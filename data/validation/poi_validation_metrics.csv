@@ -1,0 +1,20 @@
+﻿metric,value,definition
+audit_sample_size,500.0,Total manually labelled records
+retained_precision_sample,350.0,Retained pet-service records sampled for precision
+borderline_sample,100.0,Ambiguous pet-related records
+excluded_recall_sample,50.0,Broad pet-related candidates excluded by final rule
+true_positives_retained,317.0,Retained records manually labelled true pet service
+false_positives_retained,2.0,Retained records manually labelled not pet service
+unclear_retained,31.0,Retained records manually labelled unclear
+false_negatives_excluded,12.0,Excluded candidate records manually labelled true pet service
+unclear_excluded,7.0,Excluded candidate records manually labelled unclear
+precision_conservative,0.9057142857142857,TP retained / retained sample; unclear counted conservatively
+precision_excluding_unclear,0.9937304075235109,TP retained / (TP + FP) among retained sample
+recall_oriented_estimate,0.9635258358662614,TP retained / (TP retained + FN in excluded sample)
+f1_conservative,0.9337260677466863,F1 using conservative precision and recall-oriented estimate
+subcategory_accuracy,0.61198738170347,Rule subcategory matches manual subcategory among true pet retained records
+borderline_true_pet,2.0,Borderline records manually labelled true pet service
+borderline_not_pet,83.0,Borderline records manually labelled not pet service
+borderline_unclear,15.0,Borderline records manually labelled unclear
+duplicate_issue_rate,0.0,Duplicate or possible duplicate records / audit sample
+coordinate_issue_rate,0.0,Implausible or outside-boundary coordinate records / audit sample

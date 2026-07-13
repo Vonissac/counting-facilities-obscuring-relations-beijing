@@ -1,0 +1,5 @@
+weight,qualified_or_changed_streets,local_host,care_cluster,adjacent_beneficiary,balanced_or_moderate,low_care_position,agreement_with_knn8
+KNN-6,100,12,45,21,194,67,0.9646017699115044
+KNN-8,98,11,45,19,196,68,1.0
+KNN-10,102,13,47,21,190,68,0.976401179941003
+Queen,89,5,46,16,204,68,0.9469026548672567

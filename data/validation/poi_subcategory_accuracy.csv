@@ -1,0 +1,5 @@
+﻿manual_subcategory,n,correct,accuracy
+medical,83,80,0.963855421686747
+lifestyle_care,38,17,0.4473684210526316
+retail,194,96,0.4948453608247423
+other_pet,2,1,0.5

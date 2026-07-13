@@ -1,0 +1,3 @@
+model,N,R2,Adj_R2,AIC,terms
+baseline_slx,128,0.43452275278730323,0.3644636248140488,138.43935857895687,log_price; log_ntl; pct_15_59; pct_uni; household_size; log_dist; log_area; W_log_price; W_log_ntl; W_pct_15_59; W_pct_uni; W_household_size; W_log_dist; W_log_area
+slx_plus_built_form_controls,128,0.4916686108344889,0.3966533979063559,136.80268860659123,log_price; log_ntl; pct_15_59; pct_uni; household_size; log_dist; log_area; W_log_price; W_log_ntl; W_pct_15_59; W_pct_uni; W_household_size; W_log_dist; W_log_area; road_density_log; major_road_density_log; intersection_density_log; nearest_major_road_log; compactness; building_coverage_ratio
